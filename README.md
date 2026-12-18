@@ -12,7 +12,7 @@
 
 My TV's home screen was so bloated with ads that it got slow. Sponsored rows, recommendation tiles, full-screen promos for shows I'd never watch, and every click had a little lag to it. I wanted the opposite: a home screen that's fast, quiet, and actually useful when nothing is playing.
 
-So instead of putting up with it, I took control of it with software. I designed my own from scratch and built it with my AI agent team. It replaces the stock Google TV home screen on a budget TCL TV in my living room. It shows the time, the weather, what's playing, tonight's games and how my home server is doing, and it gets out of the way the second I open an app.
+So instead of putting up with it, I took control of it with software. I designed my own from scratch and built it with my AI agent team. It replaces the stock Google TV home screen on a budget TCL TV in my living room. It shows the time, the weather, what's playing, tonight's games and how my home server is doing.
 
 ## How it works, in 8 pictures
 
